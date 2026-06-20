@@ -1,0 +1,147 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* Body */
+body {
+    font-size: 20px;
+    line-height: 1.8;
+    background: linear-gradient(to right, #3e6b8a, #1f4c6b);
+    color: #f2f2f2;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Layout Container */
+main {
+    max-width: 1200px;  /* slightly wider */
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(6px);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+    text-decoration: none;
+    color: #1f4c6b;
+    font-weight: 600;
+    font-size: 1.05em;
+}
+
+nav a:hover {
+    color: #cdb54a;
+    border-bottom: 2px solid #cdb54a;
+}
+
+/* Hero Header */
+header.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 50px;
+    text-align: center;
+    color: #e6c84f;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+/* Sections */
+section.content-block {
+    background: rgba(255,255,255,0.05);
+    padding: 40px 30px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-wrap: wrap;       /* allows text + image side by side */
+    align-items: center;
+    gap: 30px;
+}
+
+/* Paragraphs */
+section.content-block p {
+    flex: 1 1 500px;       /* take up space but allow wrapping */
+    text-align: justify;
+    font-size: 1.15em;
+}
+
+/* Images */
+section.content-block img {
+    flex: 1 1 400px;       /* allow image to share space with text */
+    max-width: 100%;
+    border-radius: 14px;
+    border: 2px solid rgba(230,200,79,0.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+section.content-block img:hover {
+    transform: scale(1.015);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+}
+
+.video-block {
+    background: rgba(255,255,255,0.05);
+    padding: 24px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.video-block video {
+    display: block;
+    width: 100%;
+    max-height: 75vh;
+    border-radius: 14px;
+    border: 2px solid rgba(230,200,79,0.5);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    background: #000;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #e0c96b;
+    padding: 40px 0;
+    font-size: 0.9em;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+h2 {
+    font-size: 2rem;
+    margin: 40px 0;
+    text-align: center;
+    color: #e6c84f;
+}
+
+
+.secondh1 {
+    text-align: center;
+    margin: 60px 0 20px 0;
+    color: #e6c84f;       /* golden-ish like your theme */
+    font-size: 2.5rem;    /* a bit bigger than h2 */
+    font-weight: 700;      /* bold for impact */
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5); /* makes it pop */
+    letter-spacing: 1px;  /* nice subtle spacing */
+}
